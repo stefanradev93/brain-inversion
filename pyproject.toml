@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "BrainInversion"
+version = "0.1.0"
+description = "Inverting brain emulators"
+authors = [
+  { name="Stefan T. Radev", email="stefan.radev93@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+  "bayesflow",
+  "tribev2[plotting] @ git+https://github.com/facebookresearch/tribev2.git",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
