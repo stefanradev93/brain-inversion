@@ -3,6 +3,7 @@ keys/
 checkpoints/
 data/
 playground*
+tts_models/
 
 __pycache__/
 *.pyc
