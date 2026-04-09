@@ -856,12 +856,14 @@ class TribeBrainMapWrapper:
             voice = self.ensure_piper_voice()
             with wave.open(str(audio_path), "wb") as wav_file:
                 voice.synthesize_wav(text, wav_file)
+            del voice
             return audio_path
 
         elif self.tts_backend == "gtts":
             from gtts import gTTS
             tts = gTTS(text=text, lang="en")
             tts.save(str(audio_path))
+            del tts
             return audio_path
 
         else:
