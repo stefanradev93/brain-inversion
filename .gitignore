@@ -9,6 +9,7 @@ artifacts/
 data-debug/
 BrainInversion.egg-info
 inspect_brains
+legacy_files
 
 __pycache__/
 *.pyc

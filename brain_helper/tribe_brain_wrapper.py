@@ -8,7 +8,7 @@ import numpy as np
 from piper import PiperVoice
 import wave
 
-from whisper_x import (
+from .whisper_x import (
     WhisperXConfig,
     WhisperXSession,
     language_to_whisperx_code,
